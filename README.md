@@ -1,2 +1,3 @@
 # recipe-test
-Test repo, safe to delete
+
+A test repo with made-up journal entries. Safe to delete.
